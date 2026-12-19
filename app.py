@@ -120,9 +120,9 @@ demo = gr.Interface(
     title="TELEKOMÜNİKASYON MÜŞTERİ KAYBI KARAR DESTEK SİSTEMİ",
     description="Müşteri bilgilerini girerek kayıp olasılığını ve risk seviyesini öğrenebilirsiniz.",
     submit_btn="Müşteri Kaybını Tahmin Et",
-    clear_btn="Bilgileri Temizle"
+    clear_btn="Bilgileri Temizle",
+    flagging_mode="never"
 )
 
 if __name__ == "__main__":
     demo.launch(server_name="0.0.0.0", server_port=int(os.environ.get("PORT", 7860)))
-
