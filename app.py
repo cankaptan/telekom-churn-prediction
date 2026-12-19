@@ -17,6 +17,8 @@ def churn_prediction(
     contract, paperless_billing, payment_method,
     monthly_charges, total_charges
 ):
+    monthly_charges = float(monthly_charges)
+    total_charges = float(total_charges)
     if phone_service == "No":
         multiple_lines = "No phone service"
 
